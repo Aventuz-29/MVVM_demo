@@ -26,3 +26,4 @@ MainWindow.xaml.cs удален полностью.
 В MainWindow.xaml добавлены 3 кнопки («Рассчитать», «Сбросить», «Копировать»), привязанные через {Binding ...Command};
 Для копирования в буфер обмена в методе Copy() используется Clipboard.SetText(MonthsText).
 
+
